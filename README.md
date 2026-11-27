@@ -4,8 +4,8 @@
 
 **Do not install a package or trust a configuration just because an assistant suggested it. Verify the evidence first.**
 
-[![Source](https://img.shields.io/badge/source-v0.1.0-314e56?style=flat-square)](pyproject.toml)
-[![Local tests](https://img.shields.io/badge/local%20tests-16%20passed-28765f?style=flat-square)](tests/)
+[![Source](https://img.shields.io/badge/source-v0.1.1-314e56?style=flat-square)](pyproject.toml)
+[![Local tests](https://img.shields.io/badge/local%20tests-19%20passed-28765f?style=flat-square)](tests/)
 [![CI](https://github.com/ahmedsaeed1-eng/dependencyproof-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ahmedsaeed1-eng/dependencyproof-mcp/actions/workflows/ci.yml)
 [![GitHub stars](https://img.shields.io/github/stars/ahmedsaeed1-eng/dependencyproof-mcp?style=flat-square&color=ca8e42)](https://github.com/ahmedsaeed1-eng/dependencyproof-mcp/stargazers)
 
@@ -127,7 +127,7 @@ A dependency claim may add:
 
 - `section`: exact manifest section or declaration group name.
 - `constraint`: expected declaration string. Python specifiers are represented using PyPA's parsed specifier string; npm constraints remain verbatim. This check is string equality, not mathematical range equivalence.
-- `version`: requested version. Status is supported only when that exact version appears in caller metadata and the supported constraint check passes. Contradiction comes from the manifest predicate, never absence from nonexhaustive metadata. Conditional requirements and direct references remain unresolved.
+- `version`: requested version. Status is supported only when that exact version appears in caller metadata and the supported constraint check passes. Contradiction comes from the manifest predicate, never absence from nonexhaustive metadata. Multiple mandatory Python constraints are checked conjunctively. Conditional requirements and direct references remain unresolved.
 
 A config claim uses a path of object/table keys and optionally an expected JSON value:
 
@@ -179,9 +179,12 @@ Before adding or changing a dependency or configuration:
 ## Reproduce the tests
 
 ```sh
+python -m pip install ".[test]"
+ruff check dependencyproof tests
+black --check dependencyproof tests
 python -m unittest discover -s tests -v
 ```
 
-Local tests cover malformed/duplicate JSON, PEP 440 version evidence, name normalization, ambiguous Python mapping, missing declarations, incomplete installer configurations, nested config value mismatch, exact npm versions, unknown ranges and prereleases, CLI behavior, and a real official MCP stdio client session. CI is configured for Python 3.11/3.12 on Linux, macOS and Windows, but passing results on those hosts must be established by the workflow itself.
+Local tests cover malformed/duplicate JSON, PEP 440 version evidence, name normalization, ambiguous Python mapping, missing declarations, incomplete installer configurations, nested config value mismatch, exact npm versions, unknown ranges and prereleases, CLI behavior, and a real official MCP stdio client session. 19 local tests (including 75 generated property examples), Ruff and Black passed on Linux/Python 3.12. CI is configured for Python 3.11/3.12 on Linux, macOS and Windows, but passing results on those hosts must be established by the workflow itself.
 
 MIT license. See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).

@@ -17,5 +17,5 @@
 <rect x="664" y="167" width="118" height="22" rx="11" fill="#c9e6cb"/><text x="723" y="182" font-size="12" text-anchor="middle" font-weight="bold" fill="#245a38">SUPPORTED</text>
 <rect x="664" y="201" width="137" height="22" rx="11" fill="#f5dbd3"/><text x="732" y="216" font-size="12" text-anchor="middle" font-weight="bold" fill="#8b4236">CONTRADICTED</text>
 <rect x="664" y="235" width="105" height="22" rx="11" fill="#f4e7c3"/><text x="716" y="250" font-size="12" text-anchor="middle" font-weight="bold" fill="#745a21">UNKNOWN</text>
-<text x="30" y="291" font-size="13" fill="#526960">Verify supplied evidence. Do not invent missing evidence.</text><text x="889" y="291" font-size="12" text-anchor="end" fill="#526960">v0.1.0</text>
+<text x="30" y="291" font-size="13" fill="#526960">Verify supplied evidence. Do not invent missing evidence.</text><text x="889" y="291" font-size="12" text-anchor="end" fill="#526960">v0.1.1</text>
 </g></svg>
