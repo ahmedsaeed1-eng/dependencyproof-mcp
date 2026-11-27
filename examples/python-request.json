@@ -1,0 +1,14 @@
+{
+  "format": "requirements.txt",
+  "manifest": "Pillow==10.4.0\nrequests>=2.30,<3\n",
+  "imports": "import PIL.Image\nimport json\nimport requests\nfrom . import helpers\n",
+  "metadata": [
+    {"name":"Pillow","versions":["10.4.0"],"import_names":["PIL"],"provenance":"illustrative fixture only"},
+    {"name":"requests","versions":["2.32.3"],"import_names":["requests"],"provenance":"illustrative fixture only"}
+  ],
+  "claims": [
+    {"kind":"dependency","name":"requests","version":"2.32.3"},
+    {"kind":"dependency","name":"requests","version":"3.0.0"},
+    {"kind":"dependency","name":"requests","version":"2.31.0"}
+  ]
+}
