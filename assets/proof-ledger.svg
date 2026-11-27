@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="315" viewBox="0 0 920 315" role="img" aria-labelledby="title description">
+<title id="title">DependencyProof</title><desc id="description">An evidence ledger maps a dependency claim to supported, contradicted, or unknown, using only provided evidence.</desc>
+<rect width="920" height="315" rx="12" fill="#eef3ee"/>
+<rect x="0" y="0" width="920" height="80" rx="12" fill="#244f48"/><rect x="0" y="60" width="920" height="20" fill="#244f48"/>
+<g font-family="Arial,sans-serif">
+<g transform="translate(29 19)"><rect width="42" height="42" rx="8" fill="#deedd6"/><path d="M10 12h22M10 21h15M10 30h7m7-4 5 5 8-10" stroke="#244f48" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="88" y="43" font-size="29" font-weight="bold" fill="#f5fff5">DependencyProof</text>
+<text x="88" y="61" font-size="12" fill="#c7dfc9">DECLARATIONS  /  IMPORTS  /  VERSION EVIDENCE</text>
+<text x="889" y="43" font-size="13" text-anchor="end" fill="#c7dfc9" letter-spacing="2">LOCAL MCP</text>
+<g fill="#324d45"><text x="30" y="112" font-weight="bold" font-size="13" letter-spacing="2">EVIDENCE LEDGER</text><text x="889" y="112" text-anchor="end" font-size="12">ILLUSTRATIVE RECORDS</text></g>
+<rect x="30" y="127" width="860" height="136" rx="6" fill="#fff" stroke="#c6d7cb"/>
+<path d="M30 161h860m-860 34h860m-860 34h860M325 127v136M646 127v136" stroke="#d8e3db"/>
+<g fill="#526960" font-size="12" font-weight="bold"><text x="47" y="149">CLAIM</text><text x="342" y="149">SUPPLIED EVIDENCE</text><text x="664" y="149">VERDICT</text></g>
+<g fill="#29473e" font-size="15"><text x="47" y="183">example-ui @ 1.2.0</text><text x="342" y="183">Exact pin, version listed</text>
+<text x="47" y="217">example-ui @ 1.3.0</text><text x="342" y="217">Exact pin is 1.2.0</text>
+<text x="47" y="251">example-router @ 3.1.0</text><text x="342" y="251">Range needs parser</text></g>
+<rect x="664" y="167" width="118" height="22" rx="11" fill="#c9e6cb"/><text x="723" y="182" font-size="12" text-anchor="middle" font-weight="bold" fill="#245a38">SUPPORTED</text>
+<rect x="664" y="201" width="137" height="22" rx="11" fill="#f5dbd3"/><text x="732" y="216" font-size="12" text-anchor="middle" font-weight="bold" fill="#8b4236">CONTRADICTED</text>
+<rect x="664" y="235" width="105" height="22" rx="11" fill="#f4e7c3"/><text x="716" y="250" font-size="12" text-anchor="middle" font-weight="bold" fill="#745a21">UNKNOWN</text>
+<text x="30" y="291" font-size="13" fill="#526960">Verify supplied evidence. Do not invent missing evidence.</text><text x="889" y="291" font-size="12" text-anchor="end" fill="#526960">v0.1.0</text>
+</g></svg>
