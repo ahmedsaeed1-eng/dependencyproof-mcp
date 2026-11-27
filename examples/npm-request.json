@@ -1,0 +1,15 @@
+{
+  "format": "package.json",
+  "manifest": "{\"dependencies\":{\"example-ui\":\"1.2.0\",\"example-router\":\"^3.0.0\"},\"scripts\":{\"test\":\"node --test\"}}",
+  "imports": "import {Button} from 'example-ui/components';\nimport route from 'example-router';\nimport helper from 'example-helper';\nimport fs from 'node:fs';",
+  "metadata": [
+    {"name":"example-ui","versions":["1.2.0","1.3.0"],"provenance":"illustrative fixture only"},
+    {"name":"example-router","versions":["3.1.0"],"provenance":"illustrative fixture only"}
+  ],
+  "claims": [
+    {"kind":"dependency","name":"example-ui","version":"1.2.0"},
+    {"kind":"dependency","name":"example-ui","version":"1.3.0"},
+    {"kind":"dependency","name":"example-router","version":"3.1.0"},
+    {"kind":"config","path":["scripts","build"]}
+  ]
+}
