@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dependencyproof-mcp"
+version = "0.1.0"
+description = "Offline verification of explicit dependency, import and configuration claims."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Ahmed Saeed"}]
+dependencies = ["mcp==1.29.0", "packaging>=24,<27"]
+
+[project.scripts]
+dependencyproof = "dependencyproof.__main__:main"
+dependencyproof-mcp = "dependencyproof.server:main"
+
+[project.urls]
+Repository = "https://github.com/ahmedsaeed1-eng/dependencyproof-mcp"
+
+[tool.setuptools.packages.find]
+include = ["dependencyproof*"]
