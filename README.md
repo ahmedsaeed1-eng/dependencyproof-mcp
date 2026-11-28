@@ -1,5 +1,7 @@
 # DependencyProof MCP
 
+<!-- mcp-name: io.github.ahmedsaeed1-eng/dependencyproof-mcp -->
+
 ![DependencyProof proof ledger — declaration, observation, evidence, verdict](assets/proof-ledger.svg)
 
 **Do not install a package or trust a configuration just because an assistant suggested it. Verify the evidence first.**
@@ -188,3 +190,8 @@ python -m unittest discover -s tests -v
 Local tests cover malformed/duplicate JSON, PEP 440 version evidence, name normalization, ambiguous Python mapping, missing declarations, incomplete installer configurations, nested config value mismatch, exact npm versions, unknown ranges and prereleases, CLI behavior, and a real official MCP stdio client session. 19 local tests (including 75 generated property examples), Ruff and Black passed on Linux/Python 3.12. CI is configured for Python 3.11/3.12 on Linux, macOS and Windows, but passing results on those hosts must be established by the workflow itself.
 
 MIT license. See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).
+
+### Distribution
+
+A release workflow is prepared for future PyPI Trusted Publishing and requires explicit dispatch with publishing enabled plus configured publisher authorization. The package is not yet published; use the source installation above.
+The included MCP server metadata prepares its registry entry, not a claim that it is already listed.
