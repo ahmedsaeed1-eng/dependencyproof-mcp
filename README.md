@@ -195,3 +195,6 @@ MIT license. See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).
 
 A release workflow is prepared for future PyPI Trusted Publishing and requires explicit dispatch with publishing enabled plus configured publisher authorization. The package is not yet published; use the source installation above.
 The included MCP server metadata prepares its registry entry, not a claim that it is already listed.
+
+For CI logs or JSONL pipelines, pass `--compact` to write the complete report
+on one line without changing its fields or exit status.

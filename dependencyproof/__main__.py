@@ -15,6 +15,9 @@ def main():
         action="store_true",
         help="Exit 1 when supplied claims or observations contradict evidence.",
     )
+    parser.add_argument(
+        "--compact", action="store_true", help="Emit the same JSON report on one line."
+    )
     args = parser.parse_args()
     try:
         raw = sys.stdin.buffer.read(MAX_BYTES + 1)
@@ -29,7 +32,10 @@ def main():
         ):
             raise InputError("Invalid review request keys")
         result = review(**request)
-        print(json.dumps(result, indent=2, ensure_ascii=True))
+        if args.compact:
+            print(json.dumps(result, separators=(",", ":"), ensure_ascii=True))
+        else:
+            print(json.dumps(result, indent=2, ensure_ascii=True))
         return int(
             args.fail_on_contradiction
             and any(
